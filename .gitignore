@@ -1,0 +1,31 @@
+# Build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Maven / logging
+*.log
+dependency-reduced-pom.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config (never commit real keys)
+*.key
+api-key*.txt
+openai_key.txt
+
+# Excluded: huge Defects4J framework clone + student submission dir
+u7465990/
+
+# Excluded: academic papers (copyright)
+*.pdf
+!reports/*.pdf
